@@ -1,0 +1,7 @@
+com.vyapp.libjdxtest.test.app-tracing-1.2.0-0 D:\.gradle\caches\8.13\transforms\22ebc31d302d15aaa416263debc356fb\transformed\tracing-1.2.0\res
+com.vyapp.libjdxtest.test.app-core-1.7.0-1 D:\.gradle\caches\8.13\transforms\8d552393e36006b4a19a307b83068107\transformed\core-1.7.0\res
+com.vyapp.libjdxtest.test.app-androidTest-2 D:\android\ANDROID_PRJ\libjdxtest\app\build\generated\res\resValues\androidTest\debug
+com.vyapp.libjdxtest.test.app-updated_navigation_xml-3 D:\android\ANDROID_PRJ\libjdxtest\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.vyapp.libjdxtest.test.app-mergeDebugAndroidTestResources-4 D:\android\ANDROID_PRJ\libjdxtest\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.vyapp.libjdxtest.test.app-mergeDebugAndroidTestResources-5 D:\android\ANDROID_PRJ\libjdxtest\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.vyapp.libjdxtest.test.app-debugAndroidTest-6 D:\android\ANDROID_PRJ\libjdxtest\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
